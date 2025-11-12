@@ -46,7 +46,7 @@ Leanclient 的界面上方是命题编写区，下方是证明区。通过在证
 
 ### 命题
 
-命题需要以[Lean 依值类型论](tutorials.md)的语法编写。以下是几个合法的命题的例子：
+命题需要以[Lean 依值类型论](Tutorials)的语法编写。以下是几个合法的命题的例子：
 - `∀ (P : Type → Prop) (Q : Prop), (∀ (x : Type), P x → Q) → (∃ (x : Type), P x) → Q`
 - `∀ {P Q R : Prop} (hab : P ∨ Q), (P ∨ R) ∨ (Q ∨ R)`
 - `{P Q : Prop} → (P → Q ↔ ¬ P ∨ Q)`
@@ -57,4 +57,4 @@ Leanclient 的界面上方是命题编写区，下方是证明区。通过在证
 
 ## 进一步阅读
 
-[依值类型论中的证明](tutorials.md)
+[依值类型论中的证明](Tutorials)
